@@ -1,0 +1,124 @@
+/* 导航栏*/
+
+  nav {
+    background: rgba(248, 248, 248, 0.121);
+    animation: load1 1.0s ease-out forwards;
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    color: #fff;
+    z-index: 100;
+  }
+
+  .nav-list {
+    list-style: none;
+    display:flex;
+    height: 60px;
+    align-items: center;
+    padding-left: 20px;
+  }
+
+  .nav-list a {
+    color: #ffffff;
+    text-decoration: none;
+    display: inline-block;
+    line-height: 60px;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-size: 15px;
+    transition: color 0.2s ease-in-out;
+    transition: background-color 0.2s ease-in-out;
+  }
+
+  .nav-list a:hover {
+    color: rgba(164, 30, 157, 0.83);
+    background: rgba(248, 248, 248, 0.082);
+  }
+  .nav-list li  {
+    position: relative;
+    overflow: hidden;
+  }
+  .nav-list li:hover  {
+    position: relative;
+    overflow: visible;
+  }
+  .nav-list li ul {
+    list-style: none;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    background-color: rgba(248, 248, 248, 0.305);
+  }
+ .now{
+    color: rgba(164, 30, 157, 0.83);
+    background: rgba(248, 248, 248, 0.082);
+ }
+  @keyframes load1 {
+    from{
+        opacity: 0;
+        transform: translateY(-60px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+  }
+
+  /*页脚*/
+  .site-footer {
+    width: 1100px;
+    margin: 0 auto;
+    padding: 40px 0 20px;
+    color: #fff;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+  }
+
+  .footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    
+  }
+
+  .footer-brand h3 {
+    font-size: 20px;
+    letter-spacing: 1px;
+    margin-bottom: 7px;
+  }
+
+  .footer-brand p {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.6);
+  }
+
+  .footer-info {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 40px;
+  }
+
+  .footer-info li {
+    flex: 1 1 calc(50% - 20px);
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  .footer-label {
+    display: inline-block;
+    width: 40px;
+    color: rgba(164, 30, 157, 0.83);
+    font-weight: 600;
+    margin-right: 10px;
+  }
+
+ 
+
+  .footer-copyright {
+    margin-top: 28px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    text-align: center;
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.45);
+  }

@@ -1,0 +1,213 @@
+/* 改动：从 loginstyle.css 迁移注册页所需样式，register.html 改为单独引用本文件 */
+html, body {
+    margin: 0;
+    height: 100%;
+  }
+  .bg-video-wrap::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.126);
+    z-index: 1;
+    pointer-events: none;
+  }
+  .bg-video-wrap {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+  }
+  .bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+  }
+  .login-box {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    
+  }
+  .login-form {
+    padding: 100px;
+    padding-top: 64px;
+    padding-bottom: 64px;
+    border-radius: 12px;
+    background: rgba(0, 0, 0, 0.244);
+    box-shadow: 0 8px 32px rgba(255, 255, 255, 0.185);
+    backdrop-filter: blur(10px);
+    box-sizing: border-box;
+  }
+  .login-form h2 {
+    margin: 0 0 32px;
+    text-align: center;
+    font-size: 32px;
+    color: #fff;
+    animation: move1 1.0s ease-out forwards;
+    opacity: 0;
+  }
+  .back-home{
+    top: 36px;
+    margin: 0 0 32px;
+    text-align: center;
+    font-size: 12px;
+    color: #fff;
+    animation: move1 1.0s ease-out forwards;
+    opacity: 0;
+    left: 50px;
+    position: absolute;
+    z-index: 5;
+  }
+  .back-home a {
+    font-size: 12px;
+    color: #fff;
+    text-decoration: none;
+  }
+  .back-home a:hover {
+    color: #1a73e8; 
+  } 
+  .load1 {
+    animation: move1 1.2s ease-out forwards;
+    opacity: 0;
+  }
+  .load2 {
+    animation: move1 1.3s ease-out forwards;
+    opacity: 0;
+  }
+  .load3 {
+    animation: move1 1.4s ease-out forwards;
+    opacity: 0;
+  }
+
+  .load4 {
+    animation: move1 1.5s ease-out forwards;
+    opacity: 0;
+  }
+  .load5 {
+    animation: move1 1.6s ease-out forwards;
+    opacity: 0;
+  }
+  .load6 {
+    animation: move1 1.7s ease-out forwards;
+    opacity: 0;
+  }
+  .form-group {
+    margin-bottom: 16px;
+  }
+  .form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #fff;
+  }
+  .form-group input,
+  .form-group select {
+    width: 300px;
+    padding: 10px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 50px;
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+    box-sizing: border-box;
+  }
+  .form-group option {
+    color: #000;
+    background: #fff;
+  }
+  .form-group input:focus,
+  .form-group select:focus {
+    border-color: #ffffff;
+    background: rgba(255, 255, 255, 0.18);
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.1);
+  }
+  /* 改动：性别单选框使用 fieldset/legend 保留分组语义，label 横向排列并沿用主题蓝 */
+  .radio-group {
+    border: 0;
+    padding: 0;
+    margin: 0 0 16px;
+  }
+  .radio-group legend {
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #fff;
+  }
+  .radio-group label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-right: 20px;
+    margin-bottom: 0;
+    font-size: 14px;
+    color: #fff;
+    cursor: pointer;
+  }
+  .radio-group input[type="radio"] {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: #1a73e8;
+    cursor: pointer;
+  }
+  .radio-group input[type="radio"]:focus-visible {
+    outline: 2px solid #8ab4ff;
+    outline-offset: 2px;
+  }
+  .login-btn {
+    width: 100%;
+    padding: 11px;
+    border: none;
+    border-radius: 50px;
+    background: #1a73e8;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bolder;
+    cursor: pointer;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .login-btn:hover {
+    background: #1558b0;
+    box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.45);
+  }
+  /* 改动：返回登录提示单独保留在注册页样式中，延后到 1.8s 出现 */
+  .login-tip {
+    margin: 18px 0 0;
+    text-align: center;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.734);
+    animation: move1 1.8s ease forwards;
+    opacity: 0;
+  }
+  .login-tip a {
+    color: #8ab4ff;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .login-tip a:hover {
+    color: #fff;
+    text-decoration: underline;
+  }
+  .login-tip a:focus-visible {
+    outline: 2px solid #8ab4ff;
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  @keyframes move1 {
+    from{
+      opacity: 0;
+      transform: translateY(120px);
+    }
+    to{
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  

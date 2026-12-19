@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>注册</title>
+  <link rel="stylesheet" href="css/registerstyle.css">
+</head>
+<body>
+<div class="bg-video-wrap">
+  <video class="bg-video" autoplay muted loop>
+    <source src="video/gamevideo.mp4" type="video/mp4">
+  </video>
+  <div class="login-box">
+    <form class="login-form" action="login.html" method="post">
+      <p class="back-home"><a href="index.html" >← 返回主页</a></p>
+      <h2>欢迎加入</h2>
+      <div class="form-group load1">
+        <label for="reg-username">用户名</label>
+        <input type="text" id="reg-username" name="username" placeholder="请输入用户名" autocomplete="username" required>
+      </div>
+      <div class="form-group load2">
+        <label for="reg-password">密码</label>
+        <input type="password" id="reg-password" name="password" placeholder="请输入密码" autocomplete="new-password" required>
+      </div>
+      <div class="form-group load3">
+        <label for="reg-confirm">确认密码</label>
+        <input type="password" id="reg-confirm" name="confirm_password" placeholder="请再次输入密码" autocomplete="new-password" required>
+      </div>
+      <!-- 改动：使用 fieldset + legend 挂载性别单选框，保证分组语义与可访问性 -->
+      <fieldset class="form-group radio-group load4">
+        <legend>性别</legend>
+        <label for="gender-male">
+          <input type="radio" id="gender-male" name="gender" value="male" required>
+          <span>男</span>
+        </label>
+        <label for="gender-female">
+          <input type="radio" id="gender-female" name="gender" value="female">
+          <span>女</span>
+        </label>
+      </fieldset>
+      <div class="form-group load5">
+        <label for="country">国家</label>
+        <select id="country" name="country" required>
+          <option value="">请选择国家</option>
+          <option value="CN">中国</option>
+          <option value="US">美国</option>
+          <option value="JP">日本</option>
+          <option value="DE">德国</option>
+        </select>
+      </div>
+      <button type="submit" class="login-btn load6">注册</button>
+      <!-- 改动：新增返回登录入口，样式与登录页的注册提示共用 -->
+      <p class="login-tip">已有账号？<a href="login.html">登录</a></p>
+    </form>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,191 @@
+
+html, body {
+    margin: 0;
+    height: 100%;
+  }
+
+
+  .bg-video-wrap {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+  }
+    .bg-video-wrap::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.126);
+    z-index: 1;
+   
+  }
+ 
+  .bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+  }
+
+ 
+  .login-box {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    box-sizing: border-box;
+  }
+  
+ 
+  .login-form {
+    position: relative;
+    padding: 100px;
+    padding-top: 64px;
+    padding-bottom: 64px;
+    border-radius: 12px;
+    background: rgba(0, 0, 0, 0.244);
+    box-shadow: 8px 8px 32px rgba(255, 255, 255, 0.185);
+    backdrop-filter: blur(10px);
+
+    z-index: 4;
+  }
+  .login-form h2 {
+    margin-top: 0px;
+    margin-bottom: 32px;
+    text-align: center;
+    font-size: 32px;
+    color: #fff;
+    animation: move1 1.0s ease-out forwards;
+    opacity: 0;
+  }
+  .back-home{
+    margin: 0 0 32px;
+    text-align: center;
+    font-size: 12px;
+    color: #fff;
+    animation: move1 1.0s ease-out forwards;
+    
+    left: 50px;
+    top: 32px;
+    position: absolute;
+    z-index: 5;
+  }
+  .back-home a {
+    font-size: 12px;
+    color: #fff;
+    text-decoration: none;
+  }
+  .back-home a:hover {
+    color: #1a73e8; 
+  } 
+  .load1{
+    animation: move1 1.2s ease-out forwards;
+    
+  }
+  .load2{
+    animation: move1 1.3s ease-out forwards;
+  
+  }
+  .load3{
+    animation: move1 1.4s ease-out forwards;
+   
+  }
+  
+  .load4 {
+    animation: move1 1.35s ease-out forwards;
+   
+  }
+  .form-group {
+    margin-bottom: 16px;
+  }
+  .form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #fff;
+  }
+  .form-group input {
+    width: 300px;
+    padding: 10px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 50px;
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+    box-sizing: border-box;
+  }
+
+  
+  .form-group input:focus {
+    border-color: #ffffff;
+    background: rgba(255, 255, 255, 0.18);
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.1);
+  }
+ 
+  .remember-row label {
+    display: inline-flex;
+    gap: 8px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.85);
+    cursor: pointer;
+  }
+  /*属性选择器*/
+  .remember-row input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: #1a73e8;
+    cursor: pointer;
+  }
+ 
+  .login-btn {
+    width: 100%;
+    padding: 11px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 50px;
+    background: #1a73e8;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bolder;
+    cursor: pointer;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .login-btn:hover {
+    background: #1558b0;
+    box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.1);
+  }
+  
+  .register-tip {
+    margin: 18px 0 0;
+    text-align: center;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.734);
+    animation: move1 1.5s ease forwards;
+  }
+  .register-tip a {
+    color: #8ab4ff;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .register-tip a:hover {
+    color: #fff;
+    text-decoration: underline;
+  }
+  
+  @keyframes move1 {
+    from{
+        opacity: 0;
+        transform: translateY(120px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+  }
